@@ -1,0 +1,10 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Rproj
+*.html
+*.zip
+*.tar.gz
+data/raw/
+output/temp/
